@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let n = parseInt(prompt("Ingresa la cantidad de términos de la serie de Fibonacci:"));
+        let b 
+        let siguiente
+        if (n <= 0) {
+            console.log("Por favor, ingresa un número mayor que 0.");
+        } else {
+            let a = 0, b = 1; 
+            let serie = "";
+
+            for (let i = 0; i < n; i++) {
+                serie += a; 
+
+                if (i < n - 1) {
+                    serie += ", "; 
+                }
+                a = b;
+                b = siguiente;
+            }
+
+            console.log("Serie: " + serie);
+        }
+    </script>
+</body>
+</html>

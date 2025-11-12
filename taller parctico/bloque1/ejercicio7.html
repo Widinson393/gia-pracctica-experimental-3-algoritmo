@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let n = parseInt(prompt("Ingresa un número para contar sus dígitos:"));
+
+        if (n === 0) {
+            console.log("Cantidad de dígitos: 1"); 
+        } else {
+            let numero = Math.abs(n); 
+            let contador = 0;
+
+            while (numero > 0) {
+                numero = Math.floor(numero / 10); 
+                contador++; 
+            }
+
+            console.log("Cantidad de dígitos: " + contador);
+        }
+
+    </script>
+</body>
+</html>

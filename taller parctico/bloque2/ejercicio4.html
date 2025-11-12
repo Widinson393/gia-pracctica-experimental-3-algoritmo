@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numeros = [6, 10, 28, 30];
+        function sumaDivisoresPropios(n) {
+            let suma = 0;
+            for (let i = 1; i < n; i++) {
+                if (n % i === 0) {
+                    suma += i;
+                }
+            }
+            return suma;
+        }
+
+        let perfectos = [];
+        for (let i = 0; i < numeros.length; i++) {
+            let n = numeros[i];
+            if (sumaDivisoresPropios(n) === n) {
+                perfectos.push(n);
+            }
+        }
+        console.log("Números perfectos: " + perfectos.join(", "));
+    </script>
+</body>
+</html>
